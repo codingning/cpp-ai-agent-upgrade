@@ -42,8 +42,10 @@
 
 | 证据源 | 结果（12-02 由 21:30 job 填） |
 |---|---|
-| 09:30 推送 | 待填 |
-| 真人回应（会话库全库按时间筛） | 待填 |
-| `F:/code/cpp-practice` git log/mtime | 待填 |
-| `E:/code/q-framework` git log/mtime | 待填 |
-| `daily/history/2026-12-02.md` | 待填 |
+| 09:30 推送 | 按时送达（09:31 cron 日志确认） |
+| 真人回应（会话库全库按时间筛，12-02 00:00 起全部 role=user） | **0 条**（仅 2 条 cron 自身 skill 注入，已排除） |
+| `F:/code/cpp-practice` git log/mtime | 无今天改动，最近 commit 11-02 15:07 |
+| `E:/code/q-framework` git log/mtime | 无今天改动，最近 commit 09-11 16:08 |
+| `daily/history/2026-12-02.md` | 不存在 |
+
+**结论：12-02（W13D3）零证据，与前两天（11-30/12-01）同一模式——第 3 天，题目字母不改，连 1 个字母都没回。**
