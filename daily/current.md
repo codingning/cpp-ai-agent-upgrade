@@ -47,7 +47,7 @@
 
 | 证据源 | 结果（12-04 由 21:30 job 填） |
 |---|---|
-| 09:30 推送 | 待填 |
+| 09:30 推送 | ✅ 12-04 09:3x 已发出（死线日版）|
 | 真人回应（会话库全库按时间筛，12-04 00:00 起全部 role=user） | 待填 |
 | `F:/code/cpp-practice` git log/mtime | 待填 |
 | `E:/code/q-framework` git log/mtime | 待填 |
